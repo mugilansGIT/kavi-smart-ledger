@@ -57,22 +57,7 @@ KAVI replaces handwritten ledgers with a calm, daylight-legible digital ledger w
 
 ---
 
-## Screenshots
 
-Add screenshots of your running application to `docs/screenshots/` and reference them here:
-
-```markdown
-![KAVI Dashboard](docs/screenshots/dashboard.png)
-![KAVI Voice Confirmation](docs/screenshots/voice-confirmation.png)
-![KAVI Customer Ledger](docs/screenshots/customer-detail.png)
-```
-
-Suggested captures for a demo or repository showcase:
-1. Dashboard with the Voice Assistant console and KPI summary cards.
-2. Voice confirmation card after parsing a Tamil or English credit command.
-3. Customer detail ledger showing computed balance and transaction history.
-
----
 
 ## Project Structure
 
@@ -226,19 +211,6 @@ SQLite database configured with `WAL` journal mode and `PRAGMA foreign_keys = ON
 
 ---
 
-## 3-Minute Demo Workflow
-
-1. Open `http://localhost:3000` to view the seeded shop dashboard (`Sri Murugan Provision Store`).
-2. Tap the microphone (or click a sample command chip) and try:
-   - `"Ramesh bought groceries worth 500 rupees on credit."` -> Review the **KAVI Understood** card -> Click **Confirm & Save**.
-3. Try a repayment:
-   - `"Ramesh paid 200 rupees."` -> Confirm -> Notice Ramesh's updated balance and spoken reply.
-4. Ask a balance question:
-   - `"How much does Kumar owe?"` -> View the prominent `₹500` answer and click **View History**.
-5. Switch to Tamil (`தமிழ்`) and test `"ரமேஷ் 200 ரூபாய் கொடுத்தார்"`.
-6. Open **Customers** and **Transactions** to verify persisted balances and test **Undo** with audit preservation.
-
----
 
 ## Known Limitations & Future Improvements
 
